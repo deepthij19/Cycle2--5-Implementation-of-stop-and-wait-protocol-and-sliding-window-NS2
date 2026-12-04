@@ -98,7 +98,7 @@ $ns run
  ```
 # OUTPUT:
 
-<img width="1481" height="832" alt="Screenshot 2026-11-30 141553" src="https://github.com/user-attachments/assets/70b882b0-3202-42f8-a3f8-73a411d3ee19" />
+
 
 
 ## RESULT:
