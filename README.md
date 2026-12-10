@@ -98,6 +98,7 @@ $ns run
  ```
 # OUTPUT:
 
+<img width="1022" height="655" alt="image" src="https://github.com/user-attachments/assets/de041b23-fbe9-4b99-88d5-76d3c4cdf35c" />
 
 
 
